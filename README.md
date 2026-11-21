@@ -1,6 +1,9 @@
 <p align="center"><img src=".github/hero.svg" alt="standard" width="880"></p>
 
 # Standard
+
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/standard&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/standard&ref=main&action=edit)
+
 Standardized project structure and build tools for use by serverless JavaScript
 applications.
 
